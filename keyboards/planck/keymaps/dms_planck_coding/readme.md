@@ -1,13 +1,13 @@
-# The Default Planck Layout
-
+# Dan's Planck Layout
 ```
   qmk flash -kb planck/rev6 -km dms_planck_coding
 
-```  qmk compile -kb planck/rev6 -km dms_planck_coding
+  qmk compile -kb planck/rev6 -km dms_planck_coding
+```
 
-Planck Keyboard
 
 ## QWERTY
+
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |TAB| q | w | e | r | t | y | u | I | o | p |BSP|
 |ESC| a | s | d | f | g | h | j | k | l |; :|’ “|
@@ -16,14 +16,14 @@ Planck Keyboard
 
 ## LOWER
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   ~  |   !  |   @  |   #  |   $  |   %  |   ^  |   &  |   *  |   (  |   )  | DEL |
+|   ~  |   !  |   @  |   #  |   $  |   %  |   ^  |   &  |   *  |   (  |   )  | BSP |
 | DEL  |  F1  |  F2  |  F3  |  F4  |  F5  |  F6  |   _  |   +  |   \[  |   \]  |  \|   |
 |      |  F7  |  F8  |  F9  |  F10 |  F11 |  F12 |ISO ~ |ISO \| |   { |    }  |      |
 |      |      |      |      |      |      |             |      | HOME | PGDN | PGUP | END  |
 
 ## RAISE
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   `  |   1  |   2  |   3  |   4  |   5  |   6  |   7  |   8  |   9  |   0  | DEL |
+|   `  |   1  |   2  |   3  |   4  |   5  |   6  |   7  |   8  |   9  |   0  | BSP |
 |DEL | F1  |  F2  |  F3  |  F4  |  F5  |  F6  |   _  |   +  |   \[  |   \]  |  \  |
 
 |      |  F7  |  F8  |  F9  |  F10 |  F11 |  F12 |ISO # |ISO / | SCCP|     |      |
